@@ -1,0 +1,22 @@
+{% load tailwind_cli %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Little Crumb Bakery{% endblock %}</title>
+  {% tailwind_css %}
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.9/dist/cdn.min.js"></script>
+</head>
+<body class="bg-amber-50 text-stone-800 font-serif">
+  <header class="border-b border-amber-200 bg-white">
+    <nav class="mx-auto flex max-w-4xl items-center justify-between px-4 py-3">
+      <a href="/" class="text-xl font-bold">🥐 Bread Daddy</a>
+    </nav>
+  </header>
+
+  <main class="mx-auto max-w-4xl px-4 py-8">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
