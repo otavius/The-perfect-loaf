@@ -1,0 +1,28 @@
+[
+{
+  "model": "shop.product",
+  "pk": 1,
+  "fields": {
+    "name": "Sourdough",
+    "description": "",
+    "price_cents": 950,
+    "active": true,
+    "default_capacity": 10,
+    "created_at": "2026-12-07T23:13:35.452Z",
+    "updated_at": "2026-12-07T23:13:35.452Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 2,
+  "fields": {
+    "name": "Cinnamon rolls",
+    "description": "",
+    "price_cents": 234,
+    "active": true,
+    "default_capacity": 15,
+    "created_at": "2026-12-07T23:14:01.159Z",
+    "updated_at": "2026-12-07T23:14:01.159Z"
+  }
+}
+]

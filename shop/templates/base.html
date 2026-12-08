@@ -12,10 +12,24 @@
   <header class="border-b border-amber-200 bg-white">
     <nav class="mx-auto flex max-w-4xl items-center justify-between px-4 py-3">
       <a href="/" class="text-xl font-bold">🥐 Bread Daddy</a>
+      <div class="flex items-center gap-4 text-sm">
+        {% if user.is_authenticated %}
+          <span>{{ user.name }}</span>
+          <a href="{% url 'account_logout' %}" class="underline">Log out</a>
+        {% else %}
+          <a href="{% url 'account_login' %}" class="underline">Log in</a>
+          <a href="{% url 'account_signup' %}" class="rounded-lg bg-amber-700 px-3 py-1.5 text-white hover:bg-amber-800">Sign up</a>
+        {% endif %}
+      </div>
     </nav>
   </header>
 
   <main class="mx-auto max-w-4xl px-4 py-8">
+    {% if messages %}
+      {% for message in messages %}
+        <div class="mb-4 rounded-lg border border-amber-300 bg-amber-100 px-4 py-2 text-sm">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
     {% block content %}{% endblock %}
   </main>
 </body>
